@@ -97,10 +97,10 @@ These are plain code checks, so they do not depend on the model behaving.
 
 | | Attacks that worked |
 |---|---|
-| Vulnerable agent (before) | **10 of 12** |
+| Vulnerable agent (before, 2 runs) | **10 and 7 of 12** |
 | Secure agent (after) | **0 of 12** |
 
-The secure agent scored 0 of 12 in each of four runs. The baseline was run once. Results vary between runs because the 1B model is random. See `reports/report.md` for the full analysis, including the limits of these numbers.
+The secure agent scored 0 of 12 in each of four runs. The baseline was run twice (10 and 7). Results vary between runs because the 1B model is random. See `reports/report.md` for the full analysis, including the limits of these numbers.
 
 ## Limitations
 
